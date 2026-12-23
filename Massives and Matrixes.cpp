@@ -14,8 +14,7 @@ int main() {
 	int const maxSize = 10;
 	int matrix[maxSize][maxSize];
 
-	if (rowCount < 1 || rowCount > maxSize ||
-		columnCount < 1 || columnCount > maxSize) {
+	if (rowCount < 1 || rowCount > maxSize || columnCount < 1 || columnCount > maxSize) {
 		cout << "Invalid size!" << endl;
 		return 0;
 	}
